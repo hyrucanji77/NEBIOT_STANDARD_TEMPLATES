@@ -18,7 +18,7 @@ El nuevo anexo A de cada plantilla de etapa identifica sus productos contables. 
 Abra un DOCX para editar una copia del proyecto o un DOTX para generar un documento nuevo. Diligencie controles entre corchetes. Tablas y áreas narrativas se expanden; la cantidad inicial de filas y páginas no limita la presentación. Añada tablas y anexos según necesidad. Reemplace los tres campos de logotipo de portada con imágenes autorizadas del ejecutor, proponente y partes interesadas, conservando proporción y funciones reales. No altere el logotipo NEBIOT. Actualice campos Word antes de exportar el PDF y revise las páginas completas.
 
 ## Overleaf
-Cargue la carpeta Overleaf como ZIP/proyecto propio, seleccione XeLaTeX y uno de los archivos raíz:
+Cargue el contenido de `Latex/` en Overleaf como proyecto independiente. Seleccione XeLaTeX y elija el archivo raíz correspondiente.
 
 NEBIOT_NIP_EN.tex / NEBIOT_NIP_ES.tex
 NEBIOT_Prefeasibility_EN.tex / NEBIOT_Prefeasibility_ES.tex
@@ -49,6 +49,12 @@ Texto azul identifica entradas; fondo verde claro identifica cálculos. Códigos
 
 Hay 50 filas de períodos, 300 de componentes y 150 de asignaciones. No son límites del programa ni horizontes de acreditación. Antes de ampliar, extienda todos los rangos dependientes, validaciones y controles y vuelva a probar el libro. Conserve el archivo original de cada presentación formal y registre correcciones aparte. No hay macros ni contraseñas; proteja la copia controlada mediante las disposiciones reales de gestión documental.
 
+## Tarifa de emisión de NVEU
+
+La hoja `Results` muestra cantidades candidatas. La tarifa de NEBIOT equivale al **3,5 % de las NVEU emitidas en cada emisión**. Si se emiten 10 000 NVEU, la tarifa equivale a 350 NVEU. No la descuente de las cantidades candidatas ni la incluya en las reservas por riesgo o en los honorarios de verificación independiente.
+
+Consulte la nota del 23 de diciembre de 2026 que sigue a U-07 en [NEB-UNT-001, página impresa 62](https://www-nebiot-org.filesusr.com/ugd/2ded3a_847e58c58fb741908a447c0ce96476b4.pdf#page=71) del Estándar NEBIOT v0.8.2.
+
 ## Lo que los libros no calculan
 No ajustan clasificadores de vegetación, reconstruyen árboles, estiman probabilidades de impulsores, eligen contrafactuales, estiman covarianzas o confianza, efectúan verificación independiente, autentican firmas, financian/cancelan reservas ni autorizan NVEU. Esos cálculos y decisiones permanecen en sus métodos y registros calificados. Components recibe sus resultados trazables. La evidencia faltante nunca se convierte en cero.
 
@@ -75,15 +81,8 @@ Cada informe incorpora el anexo CALC. Repetir el registro por resultado: archivo
 
 El libro heredado dispone de 50 filas de períodos (6–55), 300 filas de componentes (6–305) y 150 filas de asignación subperiódica (6–155). Son capacidades de la plantilla, no horizontes de proyecto aprobados. No ingresar datos fuera de esos rangos y suponer que se incluyen. Para proyectos mayores, usar segmentos de cuenta identificados con traslado de saldos iniciales, o ampliar todos los rangos dependientes mediante control de cambios y repetir las pruebas. La concordancia fuente separada cubre todas las filas anuales fuente, independientemente de esta capacidad. No omitir períodos, obligaciones o registros para hacerlos caber.
 
-### Herramientas de revisión
+### Revisión de los cálculos
 
-Tools/source_audit.py evalúa recursivamente el vocabulario de fórmulas de los dos libros fuente y compara cada celda con el resultado almacenado. Usa la biblioteca estándar de Python y no modifica el archivo. Las expresiones no soportadas se registran NOT_EVALUATED, nunca como aprobadas. Tools/formula_notation.py convierte el registro en matemáticas literales por dirección de celda. Son herramientas aritméticas, no validación de evidencia ni autorización de NVEU.
+Conserve el libro original. Registre la hoja y la celda de origen en `Source_Map` y la fórmula exacta en el anexo CALC. Compare el recálculo con el valor de referencia en `Reviewer_Match`. Si una expresión no se puede evaluar, identifíquela como pendiente y explique la causa. La concordancia aritmética por sí sola no valida la evidencia ni autoriza la emisión de NVEU.
 
-Ejemplo con las rutas propias:
-
-```text
-python Tools/source_audit.py --source EA="/ruta/original.xlsx" --output "/ruta/revision_privada"
-python Tools/formula_notation.py --alias EA --replay-ledger "/ruta/revision_privada/EA_formula_cells.csv.gz" --output "/ruta/revision_privada"
-```
-
-El paquete reutilizable no contiene entradas de clientes. El archivo restringido de revisión fuente contiene datos confidenciales y no debe distribuirse con las plantillas vacías.
+Mantenga los datos confidenciales y los expedientes de revisión separados de las plantillas públicas.

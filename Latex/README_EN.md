@@ -18,7 +18,7 @@ The new appendix A in every project-stage template identifies its related accoun
 Open a DOCX to edit a project copy, or open a DOTX to create a fresh document. Enter text in the bracketed content controls. Tables and narrative areas expand; their initial number of rows and pages is not a submission limit. Add evidence tables and annexes where needed. Replace the three cover logo fields with authorized images for the implementer, proponent and stakeholders, maintaining aspect ratio and accurate role labels. Do not alter the NEBIOT logo. Update Word fields before final PDF export and inspect the completed pages.
 
 ## Overleaf
-Upload the Overleaf folder as its own ZIP/project, select XeLaTeX, and select one of these roots:
+Upload the contents of `Latex/` to Overleaf as a separate project. Choose XeLaTeX and select the appropriate root file below.
 
 NEBIOT_NIP_EN.tex / NEBIOT_NIP_ES.tex
 NEBIOT_Prefeasibility_EN.tex / NEBIOT_Prefeasibility_ES.tex
@@ -48,6 +48,12 @@ Use NEBIOT_Environmental_Accounts_EN_v1_2.xlsx or its ES counterpart. They are s
 Blue text identifies inputs; pale-green cells are calculations. Validation codes: EA/EP, BL/PJ/LK, YES/NO, DEDUCTION/BOUND, FULL_BOUND/OTHER_PROFILE, OBSERVED/MODELED/ASSUMED/REPORTED/OVV_ASSESSED. COMPLETE and CALCULATED concern the bounded input/arithmetic check only; they are not conformity, verification or authorization decisions.
 
 There are 50 period rows, 300 component rows and 150 allocation rows. These capacities are not program limits or crediting horizons. Before adding records beyond them, extend every dependent formula range, validation range and check, and retest the expanded workbook. Keep an original, unedited file for every formally submitted calculation and record corrections separately. There are no macros or workbook passwords; protect the controlled copy through the actual document-management arrangements.
+
+## NVEU issuance fee
+
+The `Results` sheet shows candidate quantities. For each issuance, NEBIOT charges **3.5% of the NVEUs issued**. If 10,000 NVEUs are issued, the fee is 350 NVEUs. Do not deduct it from candidate quantities or include it in risk reserves or independent verification fees.
+
+See the December 23, 2026 note following U-07 in [NEB-UNT-001, printed page 62](https://www-nebiot-org.filesusr.com/ugd/2ded3a_e15b41e9045a42b89e0b295fd52c687d.pdf#page=71) of the NEBIOT Standard v0.8.2.
 
 ## What the workbooks do not calculate
 They do not fit a vegetation classifier, reconstruct trees, estimate driver probabilities, select a counterfactual, estimate covariance or confidence levels, perform independent verification, authenticate signatures, fund/cancel a reserve, or authorize NVEUs. Those calculations and decisions remain in their qualified methods and evidence records. The Components interface accepts their traceable outputs. Missing evidence never becomes a zero.

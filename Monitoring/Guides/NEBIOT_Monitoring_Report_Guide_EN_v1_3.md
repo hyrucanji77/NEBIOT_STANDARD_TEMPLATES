@@ -10,11 +10,13 @@ Use the PD as the design reference and retain the dated ex-ante forecast. Attach
 
 The governing standard remains version 0.8.2. The existing PD, Ex-Ante, Ex-Post, Migration Reconciliation and Environmental Accounts files remain edition 1.2. This edition adds the Monitoring Report; it does not modify those documents, workbook formulas or the standard.
 
+For the transition from a reported result to issuance, see the [note after U-07 in NEB-UNT-001](https://www-nebiot-org.filesusr.com/ugd/2ded3a_e15b41e9045a42b89e0b295fd52c687d.pdf#page=71). The 3.5% fee applies to issued NVEUs. Do not deduct it from the environmental result for the reporting period.
+
 ## Files and working master
 
 - `Word/NEBIOT_Monitoring_Report_EN_Template_v1_3.docx` is directly editable.
 - `Word_Templates/NEBIOT_Monitoring_Report_EN_Template_v1_3.dotx` is a reusable Word template master.
-- `Overleaf/NEBIOT_Monitoring_Report_EN.tex` is the English LaTeX entry point; the Spanish entry point ends in `_ES.tex`.
+- `Latex/NEBIOT_Monitoring_Report_EN.tex` is the English LaTeX entry point; the Spanish entry point ends in `_ES.tex`.
 - The PDFs are reading previews, not interactive forms. The initial blank document has no maximum submission length.
 
 Choose Word or LaTeX as the controlled report master. There is no automatic synchronization between Word, LaTeX and Excel. Preserve the file version, fingerprint, worksheet, cell and report-table links when transferring results.
@@ -53,7 +55,7 @@ The linked contents and XREF entries navigate to report sections. Keep their boo
 
 ## Editing in Overleaf
 
-Upload the Overleaf-only ZIP, choose XeLaTeX, and select `NEBIOT_Monitoring_Report_EN.tex` or `NEBIOT_Monitoring_Report_ES.tex`. Cover fields are in the selected root file. The editable report body is in `content/`; the shared layout is in `style/nebiot-monitoring.sty`.
+Upload the contents of `Monitoring/Latex/` to Overleaf, choose XeLaTeX, and select `NEBIOT_Monitoring_Report_EN.tex` or `NEBIOT_Monitoring_Report_ES.tex`. Cover fields are in the selected root file. The editable report body is in `content/`; the shared layout is in `style/nebiot-monitoring.sty`.
 
 Set `\MonitoringStart`, `\MonitoringEnd`, and `\MonitoringReportID` along with the project identity. Record the interval convention on the document-control page. Replace the reserved map with a properly referenced project map. Retain the bibliography and normative references when completing the template.
 

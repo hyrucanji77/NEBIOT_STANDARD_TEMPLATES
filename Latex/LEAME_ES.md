@@ -18,7 +18,7 @@ El nuevo anexo A de cada plantilla de etapa identifica sus productos contables. 
 Abra un DOCX para editar una copia del proyecto o un DOTX para generar un documento nuevo. Diligencie controles entre corchetes. Tablas y áreas narrativas se expanden; la cantidad inicial de filas y páginas no limita la presentación. Añada tablas y anexos según necesidad. Reemplace los tres campos de logotipo de portada con imágenes autorizadas del ejecutor, proponente y partes interesadas, conservando proporción y funciones reales. No altere el logotipo NEBIOT. Actualice campos Word antes de exportar el PDF y revise las páginas completas.
 
 ## Overleaf
-Cargue la carpeta Overleaf como ZIP/proyecto propio, seleccione XeLaTeX y uno de los archivos raíz:
+Cargue el contenido de `Latex/` en Overleaf como proyecto independiente. Seleccione XeLaTeX y elija el archivo raíz correspondiente.
 
 NEBIOT_NIP_EN.tex / NEBIOT_NIP_ES.tex
 NEBIOT_Prefeasibility_EN.tex / NEBIOT_Prefeasibility_ES.tex
@@ -48,6 +48,12 @@ Use NEBIOT_Environmental_Accounts_ES_v1_2.xlsx o su equivalente EN. Son libros i
 Texto azul identifica entradas; fondo verde claro identifica cálculos. Códigos: EA/EP, BL/PJ/LK, YES/NO, DEDUCTION/BOUND, FULL_BOUND/OTHER_PROFILE, OBSERVED/MODELED/ASSUMED/REPORTED/OVV_ASSESSED. COMPLETE y CALCULATED solo se refieren a controles limitados de entrada/aritmética; no son decisiones de conformidad, verificación ni autorización.
 
 Hay 50 filas de períodos, 300 de componentes y 150 de asignaciones. No son límites del programa ni horizontes de acreditación. Antes de ampliar, extienda todos los rangos dependientes, validaciones y controles y vuelva a probar el libro. Conserve el archivo original de cada presentación formal y registre correcciones aparte. No hay macros ni contraseñas; proteja la copia controlada mediante las disposiciones reales de gestión documental.
+
+## Tarifa de emisión de NVEU
+
+La hoja `Results` muestra cantidades candidatas. La tarifa de NEBIOT equivale al **3,5 % de las NVEU emitidas en cada emisión**. Si se emiten 10 000 NVEU, la tarifa equivale a 350 NVEU. No la descuente de las cantidades candidatas ni la incluya en las reservas por riesgo o en los honorarios de verificación independiente.
+
+Consulte la nota del 23 de diciembre de 2026 que sigue a U-07 en [NEB-UNT-001, página impresa 62](https://www-nebiot-org.filesusr.com/ugd/2ded3a_847e58c58fb741908a447c0ce96476b4.pdf#page=71) del Estándar NEBIOT v0.8.2.
 
 ## Lo que los libros no calculan
 No ajustan clasificadores de vegetación, reconstruyen árboles, estiman probabilidades de impulsores, eligen contrafactuales, estiman covarianzas o confianza, efectúan verificación independiente, autentican firmas, financian/cancelan reservas ni autorizan NVEU. Esos cálculos y decisiones permanecen en sus métodos y registros calificados. Components recibe sus resultados trazables. La evidencia faltante nunca se convierte en cero.

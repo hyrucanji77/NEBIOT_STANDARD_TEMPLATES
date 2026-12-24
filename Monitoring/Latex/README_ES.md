@@ -10,11 +10,13 @@ Usar el PD como referencia de diseño y conservar el pronóstico ex ante fechado
 
 El estándar rector conserva versión 0.8.2. Los archivos PD, ex ante, ex post, Conciliación de migración y Cuentas Ambientales conservan edición 1.2. Esta edición incorpora el Informe de monitoreo; no modifica aquellos documentos, las fórmulas del libro ni el estándar.
 
+Para revisar el paso del resultado al registro, consulte la [nota posterior a U-07 en NEB-UNT-001](https://www-nebiot-org.filesusr.com/ugd/2ded3a_847e58c58fb741908a447c0ce96476b4.pdf#page=71). La tarifa del 3,5 % se aplica a las NVEU emitidas. No la deduzca del resultado ambiental del período.
+
 ## Archivos y versión maestra
 
 - `Word/NEBIOT_Monitoring_Report_ES_Template_v1_3.docx` es directamente editable.
 - `Word_Templates/NEBIOT_Monitoring_Report_ES_Template_v1_3.dotx` es una plantilla maestra reutilizable de Word.
-- `Overleaf/NEBIOT_Monitoring_Report_ES.tex` es la entrada LaTeX en español; la entrada inglesa termina en `_EN.tex`.
+- `Latex/NEBIOT_Monitoring_Report_ES.tex` es la entrada LaTeX en español; la entrada inglesa termina en `_EN.tex`.
 - Los PDF son vistas de lectura, no formularios interactivos. El documento inicial no impone extensión máxima.
 
 Seleccionar Word o LaTeX como versión maestra controlada. No hay sincronización automática entre Word, LaTeX y Excel. Conservar versión, huella, hoja, celda y vínculo con tabla del informe al transferir resultados.
@@ -53,7 +55,7 @@ El contenido enlazado y las entradas XREF llevan a secciones del informe. Conser
 
 ## Edición en Overleaf
 
-Cargar el ZIP exclusivo Overleaf, seleccionar XeLaTeX y elegir `NEBIOT_Monitoring_Report_EN.tex` o `NEBIOT_Monitoring_Report_ES.tex`. Los campos de portada están en la entrada elegida; el cuerpo en `content/` y el estilo compartido en `style/nebiot-monitoring.sty`.
+Cargar el contenido de `Monitoring/Latex/` en Overleaf, seleccionar XeLaTeX y elegir `NEBIOT_Monitoring_Report_EN.tex` o `NEBIOT_Monitoring_Report_ES.tex`. Los campos de portada están en la entrada elegida; el cuerpo en `content/` y el estilo compartido en `style/nebiot-monitoring.sty`.
 
 Diligenciar `\MonitoringStart`, `\MonitoringEnd` y `\MonitoringReportID`, junto con identidad del proyecto. Registrar convención temporal en control documental. Reemplazar espacio de mapa por cartografía debidamente referenciada. Conservar bibliografía y referencias normativas al diligenciar.
 

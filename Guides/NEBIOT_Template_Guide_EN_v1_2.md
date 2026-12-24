@@ -18,7 +18,7 @@ The new appendix A in every project-stage template identifies its related accoun
 Open a DOCX to edit a project copy, or open a DOTX to create a fresh document. Enter text in the bracketed content controls. Tables and narrative areas expand; their initial number of rows and pages is not a submission limit. Add evidence tables and annexes where needed. Replace the three cover logo fields with authorized images for the implementer, proponent and stakeholders, maintaining aspect ratio and accurate role labels. Do not alter the NEBIOT logo. Update Word fields before final PDF export and inspect the completed pages.
 
 ## Overleaf
-Upload the Overleaf folder as its own ZIP/project, select XeLaTeX, and select one of these roots:
+Upload the contents of `Latex/` to Overleaf as a separate project. Choose XeLaTeX and select the appropriate root file below.
 
 NEBIOT_NIP_EN.tex / NEBIOT_NIP_ES.tex
 NEBIOT_Prefeasibility_EN.tex / NEBIOT_Prefeasibility_ES.tex
@@ -49,6 +49,12 @@ Blue text identifies inputs; pale-green cells are calculations. Validation codes
 
 There are 50 period rows, 300 component rows and 150 allocation rows. These capacities are not program limits or crediting horizons. Before adding records beyond them, extend every dependent formula range, validation range and check, and retest the expanded workbook. Keep an original, unedited file for every formally submitted calculation and record corrections separately. There are no macros or workbook passwords; protect the controlled copy through the actual document-management arrangements.
 
+## NVEU issuance fee
+
+The `Results` sheet shows candidate quantities. For each issuance, NEBIOT charges **3.5% of the NVEUs issued**. If 10,000 NVEUs are issued, the fee is 350 NVEUs. Do not deduct it from candidate quantities or include it in risk reserves or independent verification fees.
+
+See the December 23, 2026 note following U-07 in [NEB-UNT-001, printed page 62](https://www-nebiot-org.filesusr.com/ugd/2ded3a_e15b41e9045a42b89e0b295fd52c687d.pdf#page=71) of the NEBIOT Standard v0.8.2.
+
 ## What the workbooks do not calculate
 They do not fit a vegetation classifier, reconstruct trees, estimate driver probabilities, select a counterfactual, estimate covariance or confidence levels, perform independent verification, authenticate signatures, fund/cancel a reserve, or authorize NVEUs. Those calculations and decisions remain in their qualified methods and evidence records. The Components interface accepts their traceable outputs. Missing evidence never becomes a zero.
 
@@ -75,15 +81,8 @@ Each report includes a CALC appendix. Repeat its record for every reported resul
 
 The inherited calculation workbook provides 50 period rows (6–55), 300 component rows (6–305), and 150 subperiod-allocation rows (6–155). These are template capacities, not approved project horizons. Do not place data outside these formula ranges and assume that it has been included. For a larger project, use explicitly identified account segments with carried opening balances, or extend all dependent ranges through controlled change and repeat the checks. The separate source concordance covers every source annual row independently of this template capacity. No period, liability, or source record may be dropped to make data fit.
 
-### Review tools
+### Reviewing calculations
 
-Tools/source_audit.py recursively evaluates the formula vocabulary present in the two source workbooks and writes a cell-level comparison against stored results. It uses the Python standard library and does not modify the workbook. Unsupported expressions are reported as NOT_EVALUATED; do not treat them as passing. Tools/formula_notation.py converts the replay ledger to literal cell-address mathematics. These are arithmetic tools, not independent evidence validation or NVEU authorization.
+Preserve the original workbook. Record the source sheet and cell in `Source_Map` and the exact formula in the CALC appendix. Compare the recalculation with the reference value in `Reviewer_Match`. If a formula cannot be evaluated, flag it for review and explain why. Arithmetic agreement alone cannot validate the evidence or authorize NVEU issuance.
 
-Example command, with your own file paths:
-
-```text
-python Tools/source_audit.py --source EA="/path/original.xlsx" --output "/path/private_review"
-python Tools/formula_notation.py --alias EA --replay-ledger "/path/private_review/EA_formula_cells.csv.gz" --output "/path/private_review"
-```
-
-The reusable package contains no client inputs. The separate restricted source-review archive contains confidential source data and must not be distributed with blank templates.
+Keep confidential inputs and review records separate from the public templates.
